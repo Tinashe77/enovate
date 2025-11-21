@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1763397160675,
+      "tag": "0000_cooing_moonstone",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1763397219994,
+      "tag": "0001_exotic_squirrel_girl",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1763402274077,
+      "tag": "0002_normal_pretty_boy",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1763403396215,
+      "tag": "0003_true_zaran",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1763449769883,
+      "tag": "0004_pretty_betty_ross",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1763459184213,
+      "tag": "0005_heavy_spiral",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1763466728064,
+      "tag": "0006_strange_layla_miller",
+      "breakpoints": true
+    }
+  ]
+}
